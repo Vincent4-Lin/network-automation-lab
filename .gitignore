@@ -1,0 +1,21 @@
+# Secrets and local lab data
+.env
+*.env
+private/
+outputs/
+inventory/hosts.yml
+host.yml
+running_config.txt
+
+# Editor and OS files
+.vscode/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Ansible
+*.retry

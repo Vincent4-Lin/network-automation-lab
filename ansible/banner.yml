@@ -1,0 +1,19 @@
+---
+- name: Configure banner on Cisco Switch
+  hosts: switches
+  gather_facts: false
+
+  tasks:
+    - name: Set MOTD banner
+      cisco.ios.ios_banner:
+        banner: motd
+        text: |
+          ****************************************
+          * Unauthorized access is prohibited. *
+          * This switch is managed automatically. *
+          ****************************************
+        state: present
+
+    - name: Save configuration
+      cisco.ios.ios_config:
+        save_when: always
