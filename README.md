@@ -2,6 +2,12 @@
 
 這是一個 Cisco switch 網路自動化練習專案，示範如何用 Ansible 設定 MOTD banner，以及用 Python/Paramiko 備份設備的 running configuration。
 
+## Portfolio Position
+
+This repository is the network operations and automation project in my portfolio. It is separate from the SOC triage and log analysis projects: the goal here is to show hands-on networking practice with Cisco IOS, Ansible, SSH, and configuration backup.
+
+It supports my network security direction by connecting CCNA-level networking knowledge with practical automation skills.
+
 ## 專案內容
 
 - `ansible/banner.yml`: 使用 Ansible `cisco.ios` collection 設定 Cisco IOS MOTD banner。
